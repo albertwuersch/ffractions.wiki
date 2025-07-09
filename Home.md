@@ -9,6 +9,12 @@ This is the Intro
 
 The contracts are stored in the blockchain
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 # Blockchain
 
 The [ffractions](https://github.com/albertwuersch/ffractions/wiki/ffractions-blockchain#the-ffractions-blockchain) blockchain is similar to
