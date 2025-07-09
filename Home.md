@@ -14,4 +14,5 @@ The contracts are stored in the blockchain
 The [ffractions](https://github.com/albertwuersch/ffractions/wiki/ffractions-blockchain#the-ffractions-blockchain) blockchain is similar to
 
 ![This could be a graph](http://boulderberg.com/hary-halfpipe.jpg)
+
 Pic above is a graph
