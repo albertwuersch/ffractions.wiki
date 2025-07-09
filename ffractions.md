@@ -8,3 +8,7 @@ This is the Intro
 ## Contracts
 
 The contracts are stored in the blockchain
+
+# Blockchain
+
+The ffractions blockchain is similar to
