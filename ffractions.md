@@ -11,4 +11,4 @@ The contracts are stored in the blockchain
 
 # Blockchain
 
-The ffractions blockchain is similar to
+The [ffractions](https://github.com/albertwuersch/ffractions/wiki/ffractions-blockchain#the-ffractions-blockchain) blockchain is similar to
