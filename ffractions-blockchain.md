@@ -1,4 +1,4 @@
-# Blocks
+# The ffractions Blockchain
 
 Blocks contain metadata and contracts
 
